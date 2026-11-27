@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coral Route Exchange</string>
+
+    <string name="brand_first">CORAL</string>
+    <string name="brand_rest">ROUTE EXCHANGE</string>
+    <string name="splash_subtitle">PLAN · EXCHANGE · DELIVER</string>
+    <string name="splash_loading">LOADING…</string>
+    <string name="splash_logo_desc">Coral Route Exchange emblem</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_next_route">NEXT ROUTE</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_undo">UNDO</string>
+    <string name="cta_safe_hop">SAFE HOP (%1$d)</string>
+    <string name="cta_level_map">LEVEL MAP</string>
+    <string name="cta_missions">MISSIONS</string>
+    <string name="cta_collection">COLLECTION</string>
+    <string name="cta_tutorial">TUTORIAL</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_claim">CLAIM</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_cancel">CANCEL</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_next">NEXT</string>
+    <string name="cta_back">BACK</string>
+
+    <string name="theme_harbour">HARBOUR QUAY</string>
+    <string name="theme_market">MARKET ROWS</string>
+    <string name="theme_skyline">SKYLINE MILE</string>
+
+    <string name="pace_relaxed">RELAXED</string>
+    <string name="pace_standard">STANDARD</string>
+    <string name="pace_express">EXPRESS</string>
+
+    <string name="color_coral">CORAL</string>
+    <string name="color_navy">NAVY</string>
+    <string name="color_mint">MINT</string>
+    <string name="color_pearl">PEARL</string>
+    <string name="letter_coral">C</string>
+    <string name="letter_navy">N</string>
+    <string name="letter_mint">M</string>
+    <string name="letter_pearl">P</string>
+
+    <string name="menu_tagline">PLAN THE ROUTE · PAY THE FEES · DELIVER ON TIME</string>
+    <string name="menu_stage_line">STAGE %1$d · %2$s</string>
+    <string name="menu_best_score">BEST SCORE</string>
+    <string name="menu_stages">STAGES</string>
+    <string name="menu_first_route">FIRST ROUTE</string>
+    <string name="menu_not_run">NOT RUN YET</string>
+    <string name="menu_tokens_desc">Lifetime tokens earned</string>
+    <string name="menu_disclaimer">FOR ENTERTAINMENT ONLY · VIRTUAL TOKENS, NO REAL MONEY</string>
+    <string name="menu_levelmap_status">%1$d OF %2$d UNLOCKED</string>
+    <string name="menu_missions_status">%1$d ACTIVE</string>
+    <string name="menu_missions_ready">%1$d READY TO CLAIM</string>
+    <string name="menu_collection_status">%1$d / %2$d STAMPS</string>
+    <string name="menu_tutorial_status">HOW THE ROUTE WORKS</string>
+    <string name="menu_pace_value">%1$s PACE</string>
+    <string name="menu_logo_desc">Route emblem</string>
+
+    <string name="game_stage">STAGE %1$d</string>
+    <string name="game_hint_plan">TAP A NEIGHBOUR DISTRICT TO PLAN · PRESS THE CORAL BUTTON TO RUN THE VAN</string>
+    <string name="game_hint_not_adjacent">NOT ADJACENT · PICK A NEIGHBOUR</string>
+    <string name="game_hint_running">VAN ON ROUTE · HOLD ON</string>
+    <string name="game_hint_safe">SAFE HOP READY · TAP A TILE UP TO TWO STEPS AWAY</string>
+    <string name="game_hint_full">PLAN IS FULL · PRESS THE CORAL BUTTON</string>
+    <string name="game_plan_line">PLAN · %1$d HOPS · FEE %2$d · GAIN %3$d</string>
+    <string name="game_plan_empty">NO PLAN YET · THE VAN WILL TAKE ONE AUTO LEG</string>
+    <string name="game_timer">TIMER</string>
+    <string name="game_wallet">WALLET</string>
+    <string name="game_score">SCORE</string>
+    <string name="game_streak">STREAK</string>
+    <string name="game_streak_value">x%1$d</string>
+    <string name="game_timer_value">%1$d:%2$02d</string>
+    <string name="game_pause_desc">Pause the route</string>
+    <string name="game_back_desc">Back to menu</string>
+    <string name="game_van_desc">Courier van</string>
+    <string name="game_wallet_state">Wallet %1$d %2$s tokens</string>
+    <string name="game_demand">x%1$d</string>
+
+    <string name="district_plain">PLAIN</string>
+    <string name="district_checkpoint">EXCHANGE BOOTH</string>
+    <string name="district_depot">DEPOT</string>
+    <string name="district_toll">TOLL GATE</string>
+    <string name="district_boost">TIME BOOST</string>
+    <string name="district_hub">HUB</string>
+    <string name="district_desc">%1$s district, %2$s</string>
+    <string name="district_desc_hop">%1$s district, %2$s, hop %3$d of plan</string>
+    <string name="district_desc_done">%1$s district, %2$s, delivered</string>
+
+    <string name="pause_title">ROUTE PAUSED</string>
+    <string name="pause_body">THE TIMER IS HELD</string>
+
+    <string name="result_complete">ROUTE COMPLETE</string>
+    <string name="result_broken">ROUTE BROKEN</string>
+    <string name="result_expired">TIMER EXPIRED</string>
+    <string name="result_complete_sub">EVERY PARCEL SIGNED FOR</string>
+    <string name="result_broken_sub">THE WALLET RAN DRY ON HOP %1$d</string>
+    <string name="result_expired_sub">%1$d OF %2$d PARCELS DELIVERED</string>
+    <string name="result_score">SCORE</string>
+    <string name="result_parcels">PARCELS</string>
+    <string name="result_tokens">TOKENS EARNED</string>
+    <string name="result_time_left">TIME LEFT</string>
+    <string name="result_stamp_desc">Route stamp</string>
+    <string name="result_stars_desc">%1$d of 3 stars earned</string>
+    <string name="result_mission_flash">MISSION COMPLETE · %1$s</string>
+    <string name="result_best">NEW BEST SCORE</string>
+
+    <string name="fraction">%1$d / %2$d</string>
+    <string name="seconds_short">%1$ds</string>
+
+    <string name="mission_deliver_three">DELIVER 3 PARCELS IN ONE ROUTE</string>
+    <string name="mission_exchange_twice">EXCHANGE AT 2 BOOTHS IN ONE ROUTE</string>
+    <string name="mission_finish_with_time">FINISH A STAGE WITH 25 SECONDS LEFT</string>
+    <string name="mission_streak_three">REACH A STREAK OF THREE</string>
+    <string name="mission_no_toll">COMPLETE A ROUTE WITHOUT PAYING A TOLL</string>
+    <string name="mission_collect_twelve">COLLECT 12 TOKENS IN ONE ROUTE</string>
+    <string name="mission_three_stars">FINISH A STAGE WITH 3 STARS</string>
+    <string name="mission_six_hop">RUN A PLAN OF 6 HOPS IN ONE DISPATCH</string>
+    <string name="mission_two_colour">DELIVER A MINT AND A CORAL PARCEL IN ONE ROUTE</string>
+    <string name="mission_reward_stamp">+1 STAMP</string>
+    <string name="mission_reward_tokens">+1 START TOKEN</string>
+    <string name="missions_subtitle">ACTIVE CONTRACTS</string>
+    <string name="missions_empty_title">ALL MISSIONS CLEARED FOR NOW</string>
+    <string name="missions_empty_body">FINISH A ROUTE TO DRAW NEW ONES</string>
+    <string name="missions_progress_desc">Progress %1$d of %2$d</string>
+
+    <string name="collection_subtitle">ROUTE STAMPS</string>
+    <string name="collection_earned">EARNED</string>
+    <string name="collection_empty_title">NO STAMPS YET</string>
+    <string name="collection_empty_body">COMPLETE A ROUTE TO EARN YOUR FIRST</string>
+    <string name="stamp_quay_crane">QUAY CRANE</string>
+    <string name="stamp_tide_ferry">TIDE FERRY</string>
+    <string name="stamp_salt_market">SALT MARKET</string>
+    <string name="stamp_dock_lantern">DOCK LANTERN</string>
+    <string name="stamp_spice_row">SPICE ROW</string>
+    <string name="stamp_paper_arcade">PAPER ARCADE</string>
+    <string name="stamp_coin_bridge">COIN BRIDGE</string>
+    <string name="stamp_night_kiosk">NIGHT KIOSK</string>
+    <string name="stamp_glass_tower">GLASS TOWER</string>
+    <string name="stamp_tram_spiral">TRAM SPIRAL</string>
+    <string name="stamp_sky_terrace">SKY TERRACE</string>
+    <string name="stamp_beacon_hall">BEACON HALL</string>
+    <string name="cond_first_route">FINISH YOUR FIRST ROUTE</string>
+    <string name="cond_finish_quay">CLEAR HARBOUR QUAY</string>
+    <string name="cond_finish_market">CLEAR MARKET ROWS</string>
+    <string name="cond_finish_skyline">CLEAR SKYLINE MILE</string>
+    <string name="cond_claim_one">CLAIM 1 MISSION</string>
+    <string name="cond_claim_two">CLAIM 2 MISSIONS</string>
+    <string name="cond_claim_four">CLAIM 4 MISSIONS</string>
+    <string name="cond_claim_six">CLAIM 6 MISSIONS</string>
+    <string name="cond_score_500">SCORE 500 IN ONE ROUTE</string>
+    <string name="cond_score_1500">SCORE 1500 IN ONE ROUTE</string>
+    <string name="cond_streak_three">REACH A STREAK OF THREE</string>
+    <string name="cond_three_stars">EARN 3 STARS ON ANY STAGE</string>
+
+    <string name="levelmap_subtitle">NINE CITY ROUTES</string>
+    <string name="levelmap_depots">%1$d DEPOTS</string>
+    <string name="levelmap_locked">FINISH STAGE %1$d</string>
+    <string name="levelmap_current">CURRENT</string>
+    <string name="levelmap_stage_desc">Stage %1$d, %2$s, unlocked</string>
+    <string name="levelmap_locked_desc">Stage %1$d locked, finish stage %2$d first</string>
+
+    <string name="tutorial_subtitle">HOW THE ROUTE WORKS</string>
+    <string name="tutorial_step_counter">STEP %1$d OF %2$d</string>
+    <string name="tutorial_title_1">TAP TO PLAN</string>
+    <string name="tutorial_body_1">TAP A NEIGHBOURING DISTRICT TO ADD IT TO THE PLAN. TAP IT AGAIN TO UNDO.</string>
+    <string name="tutorial_title_2">PRESS THE CORAL BUTTON</string>
+    <string name="tutorial_body_2">THE CORAL BUTTON RUNS THE VAN ALONG THE WHOLE PLAN, ONE HOP AT A TIME.</string>
+    <string name="tutorial_title_3">PAY THE FEE</string>
+    <string name="tutorial_body_3">A MATCHING DISTRICT GIVES YOU A TOKEN. A DIFFERENT COLOUR COSTS YOU ONE. AN EMPTY WALLET BREAKS THE ROUTE.</string>
+    <string name="tutorial_title_4">EXCHANGE AND DELIVER</string>
+    <string name="tutorial_body_4">A BOOTH SWAPS YOUR WHOLE WALLET TO ITS COLOUR AT THE POSTED RATE. A DEPOT TAKES THE COLOUR AND AMOUNT IT DEMANDS.</string>
+    <string name="tutorial_booth_desc">Exchange booth</string>
+    <string name="tutorial_depot_desc">Parcel depot</string>
+
+    <string name="settings_subtitle">ROUTE OPTIONS</string>
+    <string name="settings_hints">ROUTE HINTS</string>
+    <string name="settings_hints_on">REACHABLE RINGS AND FEE PREVIEW SHOWN</string>
+    <string name="settings_hints_off">RINGS AND FEE PREVIEW HIDDEN</string>
+    <string name="settings_labels">COLOUR LABELS</string>
+    <string name="settings_labels_on">LETTERS PRINTED ON EVERY COIN</string>
+    <string name="settings_labels_off">COINS SHOW COLOUR ONLY</string>
+    <string name="settings_pace">PLANNING PACE</string>
+    <string name="settings_pace_value">STAGE %1$d TIMER · %2$ds</string>
+    <string name="settings_reset">RESET PROGRESS</string>
+    <string name="settings_reset_value">CLEARS STAGES, STAMPS AND SCORES</string>
+    <string name="settings_switch_on">ON</string>
+    <string name="settings_switch_off">OFF</string>
+    <string name="reset_title">RESET ALL PROGRESS</string>
+    <string name="reset_body">STAGES, STAMPS, MISSIONS AND THE BEST SCORE WILL BE CLEARED.</string>
+</resources>
